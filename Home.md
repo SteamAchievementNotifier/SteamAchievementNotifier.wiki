@@ -93,7 +93,7 @@ If running as Administrator still does not resolve the issue, try enabling **Set
 <summary>&emsp;❓ <b>"Now Tracking" notification reappears after the game closes</b></summary>
 <hr/>
 
-When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the Steam Achievement Notifier **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
+When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
 
 To fix this:
 
