@@ -15,7 +15,7 @@ See below for help with common issues, frequently asked questions and in-depth i
 </details>
 
 <details>
-<summary>&emsp;<b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out of the game</b></summary>
+<summary>&emsp;<b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
 <hr/>
 
 If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set to ***Borderless***/***Borderless Windowed*** (not ***Fullscreen***). Any application external to a ***Fullscreen*** game *cannot* display content above it\*.
