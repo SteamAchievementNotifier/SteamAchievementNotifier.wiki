@@ -11,7 +11,7 @@ See below for help with common issues, frequently asked questions and in-depth i
 <br/>
 
 <details>
-<summary>&emsp;<b>Steam says the game is still running after it has closed</b></summary>
+<summary>&emsp;<h4 style="font-weight: normal;">Steam says the game is still running after it has closed</h4></summary>
 </details>
 
 <details>
