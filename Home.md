@@ -143,6 +143,20 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 <hr/>
 </details>
 
+<details>
+<summary>&emsp;<b>Notification background is not transparent</b></summary>
+<hr/>
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;<b>Stream Notifications background is not transparent in OBS</b></summary>
+<hr/>
+
+<hr/>
+</details>
+
 </details>
 
 <details>
@@ -158,5 +172,7 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 <details>
 <summary><h2>⚙ Settings & Features</h2></summary>
 <br/>
+
+*Coming soon!*
 
 </details>
