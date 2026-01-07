@@ -12,6 +12,49 @@ See below for help with common issues, frequently asked questions and in-depth i
 
 <details>
 <summary>&emsp;<b>Steam says the game is still running after it has closed</b></summary>
+<hr/>
+
+Steam Achievement Notifier needs to "release" data for the current game to allow Steam to quit the game correctly. To do this, it needs to know what executable (EXE) runs the current game.
+
+<details>
+<summary>❓ <b>Why does Steam Achievement Notifier need to know the game's EXE?</b></summary>
+<br/>
+
+> Steam Achievement Notifier needs to know the location of each game's EXE in order to track its status - i.e. whether it is still running or closed.
+> 
+> ℹ️ *EXEs are usually found automatically for each game, but as launch methods vary greatly between games on Steam, EXEs sometimes cannot be found automatically for certain games.*
+> 
+> While Steam Achievement Notifier is tracking a game, Steam essentially sees it as another "instance" of the same game. So, if Steam Achievement Notifier cannot check the status of the actual game's EXE, it doesn't know when the game is closed in order to "release" itself.
+> 
+> In this scenario, as Steam still sees Steam Achievement Notifier's instance of the game is open, it is unable to reset the game's status from "Playing" to "Closed" - causing Steam to think the game is still running.
+</details>
+
+When encountering this issue, there are multiple options:
+
+**1. Add Auto-Release Game via window focus**
+> 
+> - If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
+> - Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game**
+>    - Within this dialog, the current game can automatically be added to **Settings** > **Games** > **Auto-Release Games** by doing the following:
+>        - Click the **Add** button
+>        - A 5-second timer will start counting down
+>        - Within these 5 seconds, focus the target game window
+>        - Once the timer completes, a new **Auto-Release Games** entry will be added for the current game
+
+**2. Manually add Auto-Release Game**
+
+> - Go to **Settings** > **Games** > **Auto-Release Games**
+> - Click **New...**
+> - Add the game's *AppID* and expected EXE file
+> - Click **Add** to create a new entry for the game
+
+> ℹ️ For more information on **Auto-Release Games**, see the [Settings & Features]() section
+
+**3. Manually release the game**
+
+> - Go to the **System Tray icon** > *right-click* > **Options** > **Release Game**
+> - (Optional) An in-app dialog may appear to confirm release
+<hr/>
 </details>
 
 <details>
@@ -20,7 +63,11 @@ See below for help with common issues, frequently asked questions and in-depth i
 
 If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set to ***Borderless***/***Borderless Windowed*** (not ***Fullscreen***). Any application external to a ***Fullscreen*** game *cannot* display content above it\*.
 
-> ℹ️ \*If the game uses DirectX 12, setting the in-game display mode to **Fullscreen** (but not **Exclusive Fullscreen**) should allow content to show above the game window, due to differences in the DX12 API vs previous versions. However, this may vary on a per-game basis, depending on implementation.
+> ℹ️ \*If the game uses *DirectX 12*, setting the in-game display mode to **Fullscreen** (but not **Exclusive Fullscreen**) should allow content to show above the game window, due to differences in the DX12 API vs previous versions. However, this may vary on a per-game basis, depending on implementation.
+
+⚠️ If the game uses *Vulkan/OpenGL*, any other external application will not be able to display content above it\*, even when set to ***Borderless***/***Borderless Windowed*** in-game. However, some games give the option of using a different graphics API (such as *DirectX 12*) instead.
+ 
+> ℹ️ \*As a workaround, converting a windowed game to ***Borderless*** using applications such as [Borderless Gaming](https://github.com/andrewmd5/Borderless-Gaming/releases/tag/9.6.0) will then allow games running under Vulkan/OpenGL to display content above the game window as normal.
 <hr/>
 </details>
 
@@ -36,6 +83,16 @@ When encountering this issue, try running **Steam Achievement Notifier (V1.9)** 
 > - Select **Run as Administrator**
 
 If running as Administrator still does not resolve the issue, try enabling **Settings** > **Advanced** > **Alt. Process Mode**.
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;<b>"Now Tracking" notification reappears after the game closes</b></summary>
+<hr/>
+
+When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the Steam Achievement Notifier **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
+
+To fix this, increase the value of **Settings** > **Advanced** > **Release Delay**. This will ensure Steam Achievement Notifier waits the specified number of seconds before attempting to track the next game - therefore allowing Steam additional time to reset the status of the current game.
 <hr/>
 </details>
 
