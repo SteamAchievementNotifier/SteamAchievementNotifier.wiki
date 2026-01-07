@@ -8,7 +8,7 @@ See below for help with common issues, frequently asked questions and in-depth i
 
 <hr/>
 <details>
-<summary><b>💡 HELP</b></summary>
+<summary align="center"><h3>💡 Help</h3></summary>
 <br/>
 
 <details>
@@ -92,7 +92,7 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 
 <hr/>
 <details>
-<summary><b>❓ FAQs</b></summary>
+<summary align="center"><h3>❓ FAQs</h3></summary>
 <br/>
 
 <details>
@@ -104,7 +104,7 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 
 <hr/>
 <details>
-<summary><b>⚙ SETTINGS & FEATURES</b></summary>
+<summary align="center"><h3>⚙ Settings & Features</h3></summary>
 <br/>
 
 </details>
