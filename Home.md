@@ -34,7 +34,7 @@ When encountering this issue, there are multiple options:
 **1. Add Auto-Release Game via window focus**
 > 
 > - If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
-> - Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game**
+> - Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game** (only available when a game is detected)
 >    - Within this dialog, the current game can automatically be added to **Settings** > **Games** > **Auto-Release Games** by doing the following:
 >        - Click the **Add** button
 >        - A 5-second timer will start counting down
