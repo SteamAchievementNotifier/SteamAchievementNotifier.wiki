@@ -31,6 +31,8 @@ Steam Achievement Notifier needs to "release" data for the current game to allow
 
 When encountering this issue, there are multiple options:
 
+> ℹ️ For more information on **Auto-Release Games**, see the [Settings & Features]() section
+
 **1. Add Auto-Release Game via window focus**
 > 
 > - If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
@@ -47,8 +49,6 @@ When encountering this issue, there are multiple options:
 > - Click **New...**
 > - Add the game's *AppID* and expected EXE file
 > - Click **Add** to create a new entry for the game
-
-> ℹ️ For more information on **Auto-Release Games**, see the [Settings & Features]() section
 
 **3. Manually release the game**
 
@@ -147,6 +147,19 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 <summary>&emsp;<b>Notification background is not transparent</b></summary>
 <hr/>
 
+If you have an NVIDIA graphics card:
+
+> - Disable G-Sync if enabled
+> - If you have changed any transparency-related settings within the NVIDIA Control Panel, try resetting them to default
+> - Alternatively, setting all NVIDIA Control Panel settings to default appears to resolve this for some users
+
+Otherwise, try deleting Steam Achievement Notifier's GPU cache:
+
+> - Close Steam Achievement Notifier if it is open (via **System Tray icon** > *right-click* > **Exit**)
+> - Open the Start menu
+> - Type `%appdata%` and press Enter
+> - In the window that appears, find the `steamachievementnotifierv1.9` folder and delete it
+> - Launch Steam Achievement Notifier again
 <hr/>
 </details>
 
@@ -154,6 +167,11 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 <summary>&emsp;<b>Stream Notifications background is not transparent in OBS</b></summary>
 <hr/>
 
+> ℹ️ For more information on **Stream Notifications**, see the [Settings & Features]() section
+
+To resolve this issue, first ensure you are using the latest version of OBS, as older versions may not support transparency when capturing windows.
+
+Then, ensure you are using **Capture Method**: *Windows 10 (1903 and up)*. Other **Capture Methods** can introduce a non-transparent background when capturing windows.
 <hr/>
 </details>
 
