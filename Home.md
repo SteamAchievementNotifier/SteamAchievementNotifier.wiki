@@ -11,7 +11,7 @@ See below for help with common issues, frequently asked questions and in-depth i
 <br/>
 
 <details>
-<summary>&emsp;<b>Steam says the game is still running after it has closed</b></summary>
+<summary>&emsp;❓ <b>Steam says the game is still running after it has closed</b></summary>
 <hr/>
 
 Steam Achievement Notifier needs to "release" data for the current game to allow Steam to quit the game correctly. To do this, it needs to know what executable (EXE) runs the current game.
@@ -33,8 +33,9 @@ When encountering this issue, there are multiple options:
 
 > ℹ️ For more information on **Auto-Release Games**, see the [Settings & Features]() section
 
-**1. Add Auto-Release Game via window focus**
-> 
+Add Auto-Release Game entry via window focus
+-
+
 > - If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
 > - Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game** (only available when a game is detected)
 >    - Within this dialog, the current game can automatically be added to **Settings** > **Games** > **Auto-Release Games** by doing the following:
@@ -43,14 +44,16 @@ When encountering this issue, there are multiple options:
 >        - Within these 5 seconds, focus the target game window
 >        - Once the timer completes, a new **Auto-Release Games** entry will be added for the current game
 
-**2. Manually add Auto-Release Game**
+Add Auto-Release Game entry manually
+-
 
 > - Go to **Settings** > **Games** > **Auto-Release Games**
 > - Click **New...**
 > - Add the game's *AppID* and expected EXE file
 > - Click **Add** to create a new entry for the game
 
-**3. Manually release the game**
+Release the game manually
+-
 
 > - Go to the **System Tray icon** > *right-click* > **Options** > **Release Game**
 > - (Optional) An in-app dialog may appear to confirm release
@@ -58,7 +61,7 @@ When encountering this issue, there are multiple options:
 </details>
 
 <details>
-<summary>&emsp;<b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
+<summary>&emsp;❓ <b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
 <hr/>
 
 If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set to ***Borderless***/***Borderless Windowed*** (not ***Fullscreen***). Any application external to a ***Fullscreen*** game *cannot* display content above it\*.
@@ -72,7 +75,7 @@ If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set
 </details>
 
 <details>
-<summary>&emsp;<b>"Now Tracking" notification spawns repeatedly</b></summary>
+<summary>&emsp;❓ <b>"Now Tracking" notification spawns repeatedly</b></summary>
 <hr/>
 
 When encountering this issue, try running **Steam Achievement Notifier (V1.9)** as Administrator:
@@ -87,7 +90,7 @@ If running as Administrator still does not resolve the issue, try enabling **Set
 </details>
 
 <details>
-<summary>&emsp;<b>"Now Tracking" notification reappears after the game closes</b></summary>
+<summary>&emsp;❓ <b>"Now Tracking" notification reappears after the game closes</b></summary>
 <hr/>
 
 When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the Steam Achievement Notifier **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
@@ -97,7 +100,7 @@ To fix this, increase the value of **Settings** > **Advanced** > **Release Delay
 </details>
 
 <details>
-<summary>&emsp;<b>"No Game Detected" displayed when a Steam game is currently running</b></summary>
+<summary>&emsp;❓ <b>"No Game Detected" displayed when a Steam game is currently running</b></summary>
 <hr/>
 
 Open **Settings** > **App Log**, then change the dropdown to `rust.log`.
@@ -128,7 +131,7 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 </details>
 
 <details>
-<summary>&emsp;<b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
+<summary>&emsp;❓ <b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
 <hr/>
 
 Try manually specifying the **Language** setting for the current game:
@@ -144,7 +147,7 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 </details>
 
 <details>
-<summary>&emsp;<b>Notification background is not transparent</b></summary>
+<summary>&emsp;❓ <b>Notification background is not transparent</b></summary>
 <hr/>
 
 If you have an NVIDIA graphics card:
@@ -164,7 +167,7 @@ Otherwise, try deleting Steam Achievement Notifier's GPU cache:
 </details>
 
 <details>
-<summary>&emsp;<b>Stream Notifications background is not transparent in OBS</b></summary>
+<summary>&emsp;❓ <b>Stream Notifications background is not transparent in OBS</b></summary>
 <hr/>
 
 > ℹ️ For more information on **Stream Notifications**, see the [Settings & Features]() section
@@ -178,11 +181,134 @@ Then, ensure you are using **Capture Method**: *Windows 10 (1903 and up)*. Other
 </details>
 
 <details>
-<summary><h2>❓ FAQs</h2></summary>
+<summary><h2>📢 FAQs</h2></summary>
 <br/>
 
 <details>
-<summary>&emsp;<b>How do I disable native Steam achievement notifications?</b></summary>
+<summary>&emsp;❓ <b>How do I disable native Steam achievement notifications?</b></summary>
+<hr/>
+
+Steam allows notifications to be globally\* disabled via **Settings** > **Notifications** > **Show Notification Toasts...** > **Never**.
+
+![steamnonotifications](https://github.com/user-attachments/assets/42557b02-d8a9-4044-99ad-1373a40cb0a6)
+
+> ⚠️ \*Changing this setting to **Never** will disable all Steam notification types - including achievements, Friends & Chat messages, online statuses etc. This is how Valve have chosen to implement the notification system on their platform, so this is not something that is able to be changed or customised by users!
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;❓ <b>Are other non-Steam launchers supported?</b></summary>
+<hr/>
+
+> 🚫 TLDR; No, only Steam is supported at this time.
+
+Other game launchers - such as Epic Games, EA Play, Origin, Rockstar, Xbox, Playstation etc. - do not provide a way to access any user's platform stats - game-related or otherwise.
+
+The reason we are able to access user/game stats on Steam is due to Valve explicitly creating and providing publicly-available APIs - i.e. Steamworks/Steam Web API - precisely for this purpose.
+
+> ℹ️ This is why there are so many sites dedicated to displaying Steam platform/game data, and relatively very few (if any) sites regarding data on any of the other launcher platforms. Because Valve allows users safe and efficient access to this data, it is utilised in many more places!
+
+Other launchers do not provide anything close to this, so the kind of data we can get for users/games on other platforms is either, at best, very limited, or non-existent.
+
+Additionally, other platforms usually also contain their own achievement ecosystems - including notifications.
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;❓ <b>Why do notifications not show over games set to Fullscreen mode?</b></summary>
+<hr/>
+
+When your in-game video settings are set to Fullscreen mode, the game is rendered in a DirectX\* window.
+
+When a game is rendered this way, DirectX "owns" the screen - i.e. nothing can be shown above it, as this window replaces the usual desktop display methods.
+
+> ℹ️ The switch from desktop to DirectX is usually visible - the whole screen will turn black momentarily while DirectX takes over.
+
+Borderless windows are exactly as described - a maximised window without borders, which allow other windows to be shown above them.
+
+Steam Achievement Notifier works by spawning an always-on-top window over your game. As above, games set to run in Fullscreen mode don't allow any other windows (such as notifications) to show over them - the notifications will appear if you switch to your desktop, but will not appear in-game.
+
+This is why you need to set your game to Borderless when using Steam Achievement Notifier.
+
+> ℹ️ \*Also applicable to Vulkan/OpenGL graphics APIs.
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;❓ <b>Will showing notifications in Fullscreen mode ever be supported?</b></summary>
+<hr/>
+
+> 🚫 TDLR; Not currently due to potential anti-cheat risks and games moving away from "true" fullscreen
+
+> ℹ️ If your game supports and is run in DirectX 12, notifications might be able to show above windows set to Fullscreen mode (depending on the implementation and available in-game display options). However, anything earlier than DX12 - e.g. DX11/DX9/Vulkan/OpenGL - will not.
+
+Using Electron, there are ways to enable notifications to show within games set to Fullscreen mode.
+
+However, due to the nature of Fullscreen graphics APIs, the only way to allow any other external window - such as a notification - to appear within a game is to "inject" code into the game window itself - i.e. create a texture within the game that mimics the content of the window you want to display.
+
+This process is extremely complex, but the complexity is greatly reduced by using external libraries to carry out this "injection" process on behalf of another application.
+
+By now, though, you have probably realised that modern games - especially those that utilise anti-cheat software - would likely look upon any attempt to "inject" external code into a game *very unfavourably*, to say the least. Whether injecting code into a game provides an in-game advantage to the player or not, running external software to do this kind of thing - no matter how innocent the reason behind it may be - could result in bad things happening to the user's account(s).
+
+For this reason, I'm not overly keen to pursue this avenue of development unless there is a guaranteed way to ensure the safety of any user's account(s).
+
+Additionally, modern games are widely adopting newer graphics APIs - namely DirectX 12 - which usually allows external content to be displayed on top of the game window in Fullscreen mode. As a result, the number of development hours needed to implement a "true" Fullscreen solution would not, in my opinion, be worth the effort solely to add support for old games, when there are plenty of free, safe and easy-to-use tools available that can work around these historic limitations.
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;❓ <b>Will using Steam Achievement Notifier affect my Steam account?</b></summary>
+<hr/>
+
+> 🚫 TLDR; No, using Steam Achievement Notifier will not affect your Steam account!
+
+Steam Achievement Notifier has no access to your Steam account, other than your achievement stats - these are accessed using internal Steam client data made available via the use of the Steamworks API.
+
+Using Steamworks to get information about a user's stats is a method provided by Valve themselves, and there is no risk to user accounts by utilizing it!
+
+> ℹ️ Steam Achievement Notifier cannot and will not ever carry out any action within Steam on behalf of the user - such as access your Steam account, message friends or make friend requests, initiate or accept trades, buy anything from the Store, access or store personal info, Steam points or saved payment information etc.
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;❓ <b>Where are Steam Achievement Notifier's files stored on my PC?</b></summary>
+<hr/>
+
+All **Steam Achievement Notifier (V1.9)** app-generated files are extracted to a few different locations on your system, depending on your OS:
+
+Installation Directory
+-
+
+The application is installed/extracted to the following directory:
+
+> - **Windows**: `C:/Users/%username%/AppData/Local/Programs/steamachievementnotifierv1.9`
+> - **Linux**\*: `~/tmp/.mount_Steam` (\*Extracted from portable AppImage - Only visible while app is running)
+
+> ℹ️ On Windows, the uninstaller is also located here.
+
+Application Data Files
+-
+
+This directory stores core files used by the application, such as:
+> - `config.json`: Steam Achievement Notifier's main configuration file,
+> - `customfiles`: The directory from which **Use Custom App Files** loads data
+
+Core files are installed in the following directory:
+
+> - **Windows**: `C:/Users/%username%/AppData/Local/Steam Achievement Notifier (V1.9)`
+> - **Linux**: `~/.local/share/Steam Achievement Notifier (V1.9)`
+
+> ℹ️ If not working correctly, you can close the app, and then either delete this directory, or rename it for backup (e.g. Steam Achievement Notifier (V1.9).old). The files will then be rebuilt from scratch on next launch!
+
+Auto-Generated Electron Directory
+-
+
+This location contains files and folders created automatically by Electron:
+
+> - **Windows**: `C:/Users/%username%/AppData/Roaming/steamachievementnotifierv1.9`
+> - **Linux**: `~/.config/steamachievementnotifierv1.9`
+
+<hr/>
 </details>
 
 </details>
