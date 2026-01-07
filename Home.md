@@ -95,7 +95,11 @@ If running as Administrator still does not resolve the issue, try enabling **Set
 
 When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the Steam Achievement Notifier **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
 
-To fix this, increase the value of **Settings** > **Advanced** > **Release Delay**. This will ensure Steam Achievement Notifier waits the specified number of seconds before attempting to track the next game - therefore allowing Steam additional time to reset the status of the current game.
+To fix this:
+
+- Increase the value of **Settings** > **Advanced** > **Release Delay**
+
+> ℹ️ This will ensure Steam Achievement Notifier waits the specified number of seconds before attempting to track the next game - therefore allowing Steam additional time to reset the status of the current game.
 <hr/>
 </details>
 
