@@ -357,10 +357,11 @@ This location contains files and folders created automatically by Electron:
 <hr/>
 
 <details>
-<summary>&emsp;<b>Language</b></summary>
+<summary>&emsp;🌐 <b>Language</b></summary>
 <br/>
 
 - **Language dropdown**: Select the UI language used within the app.
+
 - **Translate Achievements to Steam Language**: Attempt to load translations located within Steam's application files to display achievement information in the user's chosen Steam client language
 
 > ℹ️ This option attempts to locate translations in a JSON file stored within Steam's application data. If a translation for the current achievement cannot be located, achievement information retrieved from Steamworks will be displayed instead
@@ -376,12 +377,15 @@ This location contains files and folders created automatically by Electron:
 </details>
 
 <details>
-<summary>&emsp;<b>OS</b></summary>
+<summary>&emsp;🖥 <b>OS</b></summary>
 <br/>
 
 - **Create Desktop Shortcut**: Toggle a shortcut on the Desktop to run the app.
+
 - **Start at Login**: Start Steam Achievement Notifier automatically after logging in.
+
 - **Start Minimized**: After launching, hide the app UI window until opened from the System Tray.
+
 - **Disable Hardware Acceleration**\*: Disable Hardware Acceleration, which may improve performance on lower-end systems, or systems without a dedicated GPU.
 
 > ℹ️ \*App will restart after enabling/disabling this option
@@ -389,17 +393,15 @@ This location contains files and folders created automatically by Electron:
 </details>
 
 <details>
-<summary>&emsp;<b>Notifications</b></summary>
-<hr/>
+<summary>&emsp;🔔 <b>Notifications</b></summary>
+<br/>
 
 - **Trophy Mode**: Replace **Main**/**Rare**/**100%** notification types with **Bronze**/**Silver**/**Gold**/**Platinum**.
+
 - **Max Notifications**: Set the maximum number of simultaneous on-screen notifications.
+    - **Notification Spacing**: Set the distance between simultaneous on-screen notifications. *Only visible when **Max Notifications** is enabled.*
 
 > ⚠️ Increasing the number of simultaneous on-screen notifications requires more resources and may result in reduced performance.
-
-- **Notification Spacing**\*: Set the distance between simultaneous on-screen notifications.
-
-> ℹ️ \*Only visible when **Max Notifications** is enabled
 
 - **Rare Percentage**: The percentage at which **Rare** achievement notifications will be triggered.
 
@@ -416,30 +418,29 @@ This location contains files and folders created automatically by Electron:
 > If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Bronze** notification instead
 
 - **Show Percentage**: Display the unlock percentage of the achievement in the notification for the selected type(s).
-- **Sound-Only Mode**: Disable notifications, only playing sounds set via the **Customiser**.
-- **Show Tracking Notification**: Display a notification notifying the user that achievements for the detected game are being tracked.
-- **Tracking Scale**\*\*: Set the size of the tracking notification.
-- **Tracking Position**\*\*: Set the position of the tracking notification.
 
-> ℹ️ \*\*Only visible when **Show Tracking Notification** is enabled
+- **Sound-Only Mode**: Disable notifications, only playing sounds set via the **Customiser**.
+
+- **Show Tracking Notification**: Display a notification notifying the user that achievements for the detected game are being tracked.
+    - **Tracking Scale**: Set the size of the tracking notification. *Only visible when **Show Tracking Notification** is enabled*
+    - **Tracking Position**: Set the position of the tracking notification. *Only visible when **Show Tracking Notification** is enabled*
 
 - **Disable Icon Caching**: Disable caching achievement icons while launching games.
 
 > ℹ️ This can greatly improve in-app performance when launching games, and may also resolve tracking issues with games that have a large number of achievements. However, in rare instances, disabling icon caching may result in missing achievement icons in notifications
 
 - **Notification Shortcuts**: Trigger a Test Notification via a keyboard shortcut. Shortcuts can be customised for each notification type.
+
 - **Custom Trigger**: Trigger a key/combo to be simulated when unlocking an achievement. Can be used to trigger keyboard shortcuts registered in external applications.
-- **Trigger Shortcut**: Trigger the specified key/combo when an achievement is unlocked.
+    - **Trigger Shortcut**: Trigger the specified key/combo when an achievement is unlocked. Supports between 1-3 keys per shortcut. For keypresses/combos requiring less than 3 keys, press the desired keys and wait for the timer (5s) to end.
+    - **Trigger Delay**: Delay the specified key/combo by the number of seconds specified.
+    - **Use Display Time**: Delay the specified key/combo based on the current notification type's **Display Time** value (set via the **Customiser** menu).
 
-> ℹ️ Supports between 1-3 keys per shortcut. For keypresses/combos requiring less than 3 keys, press the desired keys and wait for the timer (5s) to end
-
-- **Trigger Delay**: Delay the specified key/combo by the number of seconds specified.
-- **Use Display Time**: Delay the specified key/combo based on the current notification type's **Display Time** value (set via the **Customiser** menu).
 - **Post to Discord Server**: Use a webhook URL to post in a Discord server whenever an achievement is unlocked.
-- **Webhook Types**: Toggle whether to post achievement information to a Discord server when a **Main**/**Rare**/**100%** achievement or **Test Notification** is unlocked.
-- **Add Spoiler Tag**: Add a spoiler tag to "Hidden" achievements when posted to Discord.
-- **Show AppID**: Show the Steam *AppID* of the current game in the footer of the webhook embed.
-- **Webhook URL**: Set the webhook URL for the desired Discord server.
+    - **Webhook Types**: Toggle whether to post achievement information to a Discord server when a **Main**/**Rare**/**100%** achievement or **Test Notification** is unlocked.
+    - **Add Spoiler Tag**: Add a spoiler tag to "Hidden" achievements when posted to Discord.
+    - **Show AppID**: Show the Steam *AppID* of the current game in the footer of the webhook embed.
+    - **Webhook URL**: Set the webhook URL for the desired Discord server.
 
 > ℹ️ A webhook URL is used to post to a Discord server/channel on behalf of a user or application. In order to set up a new webhook for a Discord server, the user must have a role within the desired server that allows the creation of webhooks
 > 
@@ -447,12 +448,33 @@ This location contains files and folders created automatically by Electron:
 > 
 > Refer to Discord's official documentation for more information
 
-- **Replay Notification**\*\*\*: Replay the notification for the last unlocked achievement.
-- **Replay Shortcut**\*\*\*: Replay the last achievement notification using the specified keyboard shortcut.
+- **Replay Notification**: Replay the notification for the last unlocked achievement.
+    - **Replay Shortcut**: Replay the last achievement notification using the specified keyboard shortcut.
 
-> ⚠️ \*\*\*At least one Steam achievement must be unlocked in the current session before this option can be used
+> ℹ️ At least one Steam achievement must be unlocked in the current session before this option can be used
 
-<hr/>
+</details>
+
+<details>
+<summary>&emsp;🎮 <b>Games</b></summary>
+<br/>
+
+- **Auto-Release Games**: Bypass **automatic process tracking** for specific Steam games.
+
+> ℹ️ If Steam says the current game is still running after the game window has closed, add the affected game's Steam *AppID*, along with the EXE responsible for running the game, to **Auto-Release Games**. This tells Steam Achievement Notifier that whenever this *AppID* is detected, to only check the status of this EXE.
+> 
+> When the specified EXE is detected as closed, Steam Achievement Notifier will "release" the game - allowing Steam to close the game properly.
+> 
+> For further information, see 💡 **Help** > ⚠️ **Steam says the game is still running after it has closed**
+
+- **Auto-Switch Themes**: Automatically switch to any saved **Theme** when a specific game is detected.
+
+- **Exclusion List**\*: Prevent achievements in specific Steam games from being tracked by the app.
+    - **Inclusion List**\*: Prevent all Steam games from being tracked by the app unless specified.
+    - **List Mode**: Set the behaviour of the **Exclusion**/**Inclusion List**.
+
+> ℹ️ Click the **List Mode** button (located beside the **Exclusion**/**Inclusion List** button) to toggle between the two modes
+
 </details>
 
 <hr/>
