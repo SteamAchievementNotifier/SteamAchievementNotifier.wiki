@@ -368,7 +368,7 @@ This location contains files and folders created automatically by Electron:
 - **Options**:
     - **Reset Window**: Reset the position of the app window to the center of the primary monitor.
     - **Release Game**: Manually release the current game if Steam says it is still running after being closed.
-    - **Suspend/Resume**: Manually suspend/resume the background ***Worker*** process responsible for tracking achievements. Once **Suspend** is selected, Steam Achievement Notifier will no longer be able to track any Steam game until **Resume** is selected.
+    - **Suspend/Resume**: Manually suspend/resume the background ***Worker*** process responsible for tracking achievements.
     - **Restart App**: Closes the app, then immediately re-opens it.
 
 - **Auto-Release Game**: Open the dialog to automatically add a new entry for the current game's *AppID* to **Settings** > **Games** > **Auto-Release Games** by focusing the window. *Only visible when a Steam game is being tracked*.
