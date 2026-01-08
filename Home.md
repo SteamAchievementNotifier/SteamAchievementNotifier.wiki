@@ -447,10 +447,10 @@ This location contains files and folders created automatically by Electron:
 > 
 > Refer to Discord's official documentation for more information
 
-- **Replay Notification**\*: Replay the notification for the last unlocked achievement.
-- **Replay Shortcut**\*: Replay the last achievement notification using the specified keyboard shortcut.
+- **Replay Notification**\*\*\*: Replay the notification for the last unlocked achievement.
+- **Replay Shortcut**\*\*\*: Replay the last achievement notification using the specified keyboard shortcut.
 
-> ⚠️ At least one Steam achievement must be unlocked in the current session before this option can be used
+> ⚠️ \*\*\*At least one Steam achievement must be unlocked in the current session before this option can be used
 
 <hr/>
 </details>
