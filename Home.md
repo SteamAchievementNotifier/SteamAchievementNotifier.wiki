@@ -11,13 +11,13 @@ See below for help with common issues, frequently asked questions and in-depth i
 <br/>
 
 <details>
-<summary>&emsp;❓ <b>Steam says the game is still running after it has closed</b></summary>
+<summary>&emsp;⚠️ <b>Steam says the game is still running after it has closed</b></summary>
 <hr/>
 
 Steam Achievement Notifier needs to "release" data for the current game to allow Steam to quit the game correctly. To do this, it needs to know what executable (EXE) runs the current game.
 
 <details>
-<summary>❓ <b>Why does Steam Achievement Notifier need to know the game's EXE?</b></summary>
+<summary>💭 <b>Why does Steam Achievement Notifier need to know the game's EXE?</b></summary>
 <br/>
 
 > Steam Achievement Notifier needs to know the location of each game's EXE in order to track its status - i.e. whether it is still running or closed.
@@ -61,7 +61,7 @@ Release the game manually
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
+<summary>&emsp;⚠️ <b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
 <hr/>
 
 If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set to ***Borderless***/***Borderless Windowed*** (not ***Fullscreen***). Any application external to a ***Fullscreen*** game *cannot* display content above it\*.
@@ -75,7 +75,7 @@ If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set
 </details>
 
 <details>
-<summary>&emsp;❓ <b>"Now Tracking" notification spawns repeatedly</b></summary>
+<summary>&emsp;⚠️ <b>"Now Tracking" notification spawns repeatedly</b></summary>
 <hr/>
 
 When encountering this issue, try running **Steam Achievement Notifier (V1.9)** as Administrator:
@@ -90,7 +90,7 @@ If running as Administrator still does not resolve the issue, try enabling **Set
 </details>
 
 <details>
-<summary>&emsp;❓ <b>"Now Tracking" notification reappears after the game closes</b></summary>
+<summary>&emsp;⚠️ <b>"Now Tracking" notification reappears after the game closes</b></summary>
 <hr/>
 
 When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
@@ -104,7 +104,7 @@ To fix this:
 </details>
 
 <details>
-<summary>&emsp;❓ <b>"No Game Detected" displayed when a Steam game is currently running</b></summary>
+<summary>&emsp;⚠️ <b>"No Game Detected" displayed when a Steam game is currently running</b></summary>
 <hr/>
 
 Open **Settings** > **App Log**, then change the dropdown to `rust.log`.
@@ -135,7 +135,7 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
+<summary>&emsp;⚠️ <b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
 <hr/>
 
 Try manually specifying the **Language** setting for the current game:
@@ -151,7 +151,7 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Notification background is not transparent</b></summary>
+<summary>&emsp;⚠️ <b>Notification background is not transparent</b></summary>
 <hr/>
 
 If you have an NVIDIA graphics card:
@@ -171,7 +171,7 @@ Otherwise, try deleting Steam Achievement Notifier's GPU cache:
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Stream Notifications background is not transparent in OBS</b></summary>
+<summary>&emsp;⚠️ <b>Stream Notifications background is not transparent in OBS</b></summary>
 <hr/>
 
 > ℹ️ For more information on **Stream Notifications**, see the [Settings & Features]() section
@@ -189,7 +189,7 @@ Then, ensure you are using **Capture Method**: *Windows 10 (1903 and up)*. Other
 <br/>
 
 <details>
-<summary>&emsp;❓ <b>How do I disable native Steam achievement notifications?</b></summary>
+<summary>&emsp;💭 <b>How do I disable native Steam achievement notifications?</b></summary>
 <hr/>
 
 Steam allows notifications to be globally\* disabled via **Settings** > **Notifications** > **Show Notification Toasts...** > **Never**.
@@ -201,7 +201,7 @@ Steam allows notifications to be globally\* disabled via **Settings** > **Notifi
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Are other non-Steam launchers supported?</b></summary>
+<summary>&emsp;💭 <b>Are other non-Steam launchers supported?</b></summary>
 <hr/>
 
 > 🚫 TLDR; No, only Steam is supported at this time.
@@ -219,7 +219,7 @@ Additionally, other platforms usually also contain their own achievement ecosyst
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Why do notifications not show over games set to Fullscreen mode?</b></summary>
+<summary>&emsp;💭 <b>Why do notifications not show over games set to Fullscreen mode?</b></summary>
 <hr/>
 
 When your in-game video settings are set to Fullscreen mode, the game is rendered in a DirectX\* window.
@@ -239,7 +239,7 @@ This is why you need to set your game to Borderless when using Steam Achievement
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Will showing notifications in Fullscreen mode ever be supported?</b></summary>
+<summary>&emsp;💭 <b>Will showing notifications in Fullscreen mode ever be supported?</b></summary>
 <hr/>
 
 > 🚫 TDLR; Not currently due to potential anti-cheat risks and games moving away from "true" fullscreen
@@ -261,7 +261,7 @@ Additionally, modern games are widely adopting newer graphics APIs - namely Dire
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Will using Steam Achievement Notifier affect my Steam account?</b></summary>
+<summary>&emsp;💭 <b>Will using Steam Achievement Notifier affect my Steam account?</b></summary>
 <hr/>
 
 > 🚫 TLDR; No, using Steam Achievement Notifier will not affect your Steam account!
@@ -275,7 +275,7 @@ Using Steamworks to get information about a user's stats is a method provided by
 </details>
 
 <details>
-<summary>&emsp;❓ <b>Where are Steam Achievement Notifier's files stored on my PC?</b></summary>
+<summary>&emsp;💭 <b>Where are Steam Achievement Notifier's files stored on my PC?</b></summary>
 <hr/>
 
 All **Steam Achievement Notifier (V1.9)** app-generated files are extracted to a few different locations on your system, depending on your OS:
@@ -318,9 +318,28 @@ This location contains files and folders created automatically by Electron:
 </details>
 
 <details>
-<summary><h2>⚙ Settings & Features</h2></summary>
+<summary><h2>🏆 Settings & Features</h2></summary>
 <br/>
 
-*Coming soon!*
+<details>
+<summary>&emsp;🏠 <b>Home Screen</b></summary>
+<hr/>
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;⚙ <b>Settings</b></summary>
+<hr/>
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;🎨 <b>Customiser</b></summary>
+<hr/>
+
+<hr/>
+</details>
 
 </details>
