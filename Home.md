@@ -325,17 +325,17 @@ This location contains files and folders created automatically by Electron:
 <summary>&emsp;🏠 <b>Home Screen</b></summary>
 <hr/>
 
-- **Game Display**: The game for which achievements are currently being tracked. Displays ***No Game Detected*** while no Steam game is running.
+- **Game Display**: The game for which achievements are currently being tracked. Displays ***No Game Detected*** while no game is running.
 
 <p align="center"><img width="50%" src="https://github.com/user-attachments/assets/cc84810a-b9d4-4785-8a60-4ab304c1c5b9" /></p>
 
-> ℹ️ Only displays game information for Steam games. Emulated games will appear under **Settings** > **RetroAchievements** > **Status Panel**
+> ℹ️ Only displays game information for Steam games. Emulated games will appear under **Settings** > **RetroAchievements** > **Status Panel**.
 
 - **Theme Select**: Select a previously saved **Theme**, or **sync** the current **Theme** across all notification types.
 
 <p align="center"><img width="50%" src="https://github.com/user-attachments/assets/18f36e8d-26e5-415c-81f4-e7b81ba8a69b" /></p>
 
-> ℹ️ For more information, please see **Settings & Features** > **Customiser** > **Themes**
+> ℹ️ For more information, please see **Settings & Features** > **Customiser** > **Themes**.
 
 - **Notification Type Tabs**: Switch between notification types.
 
@@ -353,6 +353,37 @@ This location contains files and folders created automatically by Electron:
 </details>
 
 <details>
+<summary>&emsp;🖱️ <b>System Tray</b></summary>
+<hr/>
+
+- **Game Display/Tracking Dot**: The game for which achievements are currently being tracked. Displays ***No Game Detected*** while no game is running. Additionally, the Tracking Dot indicates the tracking status of the app:
+
+> 🔴 No game is detected
+> 🟢 Achievements for a game are actively being tracked
+> 🟡 A game has been detected, but has no achievements
+
+> ℹ️ Only displays game information for Steam games. Emulated games will appear under **Settings** > **RetroAchievements** > **Status Panel**.
+
+- **Options**:
+    - **Reset Window**: Reset the position of the app window to the center of the primary monitor.
+    - **Release Game**: Manually release the current game if Steam says it is still running after being closed.
+    - **Suspend/Resume**: Manually suspend/resume the background ***Worker*** process responsible for tracking achievements. Once **Suspend** is selected, Steam Achievement Notifier will no longer be able to track any Steam game until **Resume** is selected.
+    - **Restart App**: Closes the app, then immediately re-opens it.
+
+- **Auto-Release Game**: Open the dialog to automatically add a new entry for the current game's *AppID* to **Settings** > **Games** > **Auto-Release Games** by focusing the window. *Only visible when a Steam game is being tracked*.
+
+> ℹ️ For more information, see **Settings & Features** > **Settings** > **Games** > **Auto-Release Games**.
+
+- **Replay Notification**: Replay the notification for the last unlocked achievement.
+
+> ℹ️ At least one achievement must be unlocked in the current session before this option can be used.
+
+- **Exit**: Closes the app. *Steam Achievement Notifier will no longer run in the background once exited.*
+
+<hr/>
+</details>
+
+<details>
 <summary>&emsp;⚙ <b>Settings</b></summary>
 <hr/>
 
@@ -362,9 +393,9 @@ This location contains files and folders created automatically by Electron:
 
 - **Language dropdown**: Select the UI language used within the app.
 
-- **Translate Achievements to Steam Language**: Attempt to load translations located within Steam's application files to display achievement information in the user's chosen Steam client language
+- **Translate Achievements to Steam Language**: Attempt to load translations located within Steam's application files to display achievement information in the user's chosen Steam client language.
 
-> ℹ️ This option attempts to locate translations in a JSON file stored within Steam's application data. If a translation for the current achievement cannot be located, achievement information retrieved from Steamworks will be displayed instead
+> ℹ️ This option attempts to locate translations in a JSON file stored within Steam's application data. If a translation for the current achievement cannot be located, achievement information retrieved from Steamworks will be displayed instead.
 
 - **Max Translation Retries**: The number of times (per 100ms) attempts to locate valid translations for the current achievement will be made.
 
@@ -388,7 +419,7 @@ This location contains files and folders created automatically by Electron:
 
 - **Disable Hardware Acceleration**\*: Disable Hardware Acceleration, which may improve performance on lower-end systems, or systems without a dedicated GPU.
 
-> ℹ️ \*App will restart after enabling/disabling this option
+> ℹ️ \*App will restart after enabling/disabling this option.
 
 </details>
 
@@ -405,36 +436,36 @@ This location contains files and folders created automatically by Electron:
 
 - **Rare Percentage**: The percentage at which **Rare** achievement notifications will be triggered.
 
-> ℹ️ Any achievement with an unlock percentage above this value will be displayed as a **Main** notification
+> ℹ️ Any achievement with an unlock percentage above this value will be displayed as a **Main** notification.
 > 
-> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Silver** notification instead
+> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Silver** notification instead.
 
 - **Silver Percentage**: The percentage at which **Silver** notification assets will be displayed (e.g. **Rarity Badges**, **Decorations** etc.).
 
-> ℹ️ Any achievement with an unlock percentage below (or equal to) this value, and above the value of **Rare Percentage**, will display notification assets configured for **Silver** rarities
+> ℹ️ Any achievement with an unlock percentage below (or equal to) this value, and above the value of **Rare Percentage**, will display notification assets configured for **Silver** rarities.
 > 
-> Any achievement with an unlock percentage above this value will display notification assets configured for **Bronze** rarities
+> Any achievement with an unlock percentage above this value will display notification assets configured for **Bronze** rarities.
 > 
-> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Bronze** notification instead
+> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Bronze** notification instead.
 
 - **Show Percentage**: Display the unlock percentage of the achievement in the notification for the selected type(s).
 
 - **Sound-Only Mode**: Disable notifications, only playing sounds set via the **Customiser**.
 
 - **Show Tracking Notification**: Display a notification notifying the user that achievements for the detected game are being tracked.
-    - **Tracking Scale**: Set the size of the tracking notification. *Only visible when **Show Tracking Notification** is enabled*
-    - **Tracking Position**: Set the position of the tracking notification. *Only visible when **Show Tracking Notification** is enabled*
+    - **Tracking Scale**: Set the size of the tracking notification. *Only visible when **Show Tracking Notification** is enabled.*
+    - **Tracking Position**: Set the position of the tracking notification. *Only visible when **Show Tracking Notification** is enabled.*
 
 - **Disable Icon Caching**: Disable caching achievement icons while launching games.
 
-> ℹ️ This can greatly improve in-app performance when launching games, and may also resolve tracking issues with games that have a large number of achievements. However, in rare instances, disabling icon caching may result in missing achievement icons in notifications
+> ℹ️ This can greatly improve in-app performance when launching games, and may also resolve tracking issues with games that have a large number of achievements. However, in rare instances, disabling icon caching may result in missing achievement icons in notifications.
 
 - **Notification Shortcuts**: Trigger a Test Notification via a keyboard shortcut. Shortcuts can be customised for each notification type.
 
 - **Custom Trigger**: Trigger a key/combo to be simulated when unlocking an achievement. Can be used to trigger keyboard shortcuts registered in external applications.
     - **Trigger Shortcut**: Trigger the specified key/combo when an achievement is unlocked. Supports between 1-3 keys per shortcut. For keypresses/combos requiring less than 3 keys, press the desired keys and wait for the timer (5s) to end.
     - **Trigger Delay**: Delay the specified key/combo by the number of seconds specified.
-    - **Use Display Time**: Delay the specified key/combo based on the current notification type's **Display Time** value (set via the **Customiser** menu).
+    - **Use Display Time**: Delay the specified key/combo based on the current notification type's **Display Time** value (set via the **Customiser**).
 
 - **Post to Discord Server**: Use a webhook URL to post in a Discord server whenever an achievement is unlocked.
     - **Webhook Types**: Toggle whether to post achievement information to a Discord server when a **Main**/**Rare**/**100%** achievement or **Test Notification** is unlocked.
@@ -442,16 +473,16 @@ This location contains files and folders created automatically by Electron:
     - **Show AppID**: Show the Steam *AppID* of the current game in the footer of the webhook embed.
     - **Webhook URL**: Set the webhook URL for the desired Discord server.
 
-> ℹ️ A webhook URL is used to post to a Discord server/channel on behalf of a user or application. In order to set up a new webhook for a Discord server, the user must have a role within the desired server that allows the creation of webhooks
+> ℹ️ A webhook URL is used to post to a Discord server/channel on behalf of a user or application. In order to set up a new webhook for a Discord server, the user must have a role within the desired server that allows the creation of webhooks.
 > 
-> ***A webhook URL is required when using this option***
+> ***A webhook URL is required when using this option.***
 > 
-> Refer to Discord's official documentation for more information
+> Refer to Discord's official documentation for more information.
 
 - **Replay Notification**: Replay the notification for the last unlocked achievement.
     - **Replay Shortcut**: Replay the last achievement notification using the specified keyboard shortcut.
 
-> ℹ️ At least one Steam achievement must be unlocked in the current session before this option can be used
+> ℹ️ At least one Steam achievement must be unlocked in the current session before this option can be used.
 
 </details>
 
@@ -465,7 +496,7 @@ This location contains files and folders created automatically by Electron:
 > 
 > When the specified EXE is detected as closed, Steam Achievement Notifier will "release" the game - allowing Steam to close the game properly.
 > 
-> For further information, see 💡 **Help** > ⚠️ **Steam says the game is still running after it has closed**
+> For further information, see 💡 **Help** > ⚠️ **Steam says the game is still running after it has closed**.
 
 - **Auto-Switch Themes**: Automatically switch to any saved **Theme** when a specific game is detected.
 
@@ -473,7 +504,7 @@ This location contains files and folders created automatically by Electron:
 - **Inclusion List**\*: Prevent all Steam games from being tracked by the app unless specified.
     - **List Mode**: Set the behaviour of the **Exclusion**/**Inclusion List**.
 
-> ℹ️ \*Click the **List Mode** button (located beside the **Exclusion**/**Inclusion List** button) to toggle between the two modes
+> ℹ️ \*Click the **List Mode** button (located beside the **Exclusion**/**Inclusion List** button) to toggle between the two modes.
 
 </details>
 
@@ -538,7 +569,7 @@ This location contains files and folders created automatically by Electron:
 
 - **Show Tooltips**: Display tooltips when hovering over certain UI elements.
 
-- **Show System Tray Options**: Display all options usually located under **System Tray** > **Options** in **Settings** > **Misc.**.
+- **Show System Tray Options**: Display all options usually located under **System Tray** > **Options** in **Settings** > **Misc.**
 
 - **Release Game Shortcut**: Release the currently tracked game using the specified keyboard shortcut.
 
