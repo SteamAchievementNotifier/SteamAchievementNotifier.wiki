@@ -470,10 +470,10 @@ This location contains files and folders created automatically by Electron:
 - **Auto-Switch Themes**: Automatically switch to any saved **Theme** when a specific game is detected.
 
 - **Exclusion List**\*: Prevent achievements in specific Steam games from being tracked by the app.
-    - **Inclusion List**\*: Prevent all Steam games from being tracked by the app unless specified.
+- **Inclusion List**\*: Prevent all Steam games from being tracked by the app unless specified.
     - **List Mode**: Set the behaviour of the **Exclusion**/**Inclusion List**.
 
-> ℹ️ Click the **List Mode** button (located beside the **Exclusion**/**Inclusion List** button) to toggle between the two modes
+> ℹ️ \*Click the **List Mode** button (located beside the **Exclusion**/**Inclusion List** button) to toggle between the two modes
 
 </details>
 
