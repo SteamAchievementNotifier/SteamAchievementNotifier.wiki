@@ -325,12 +325,135 @@ This location contains files and folders created automatically by Electron:
 <summary>&emsp;🏠 <b>Home Screen</b></summary>
 <hr/>
 
+- **Game Display**: The game for which achievements are currently being tracked. Displays ***No Game Detected*** while no Steam game is running.
+
+<p align="center"><img width="50%" src="https://github.com/user-attachments/assets/cc84810a-b9d4-4785-8a60-4ab304c1c5b9" /></p>
+
+> ℹ️ Only displays game information for Steam games. Emulated games will appear under **Settings** > **RetroAchievements** > **Status Panel**
+
+- **Theme Select**: Select a previously saved **Theme**, or **sync** the current **Theme** across all notification types.
+
+<p align="center"><img width="50%" src="https://github.com/user-attachments/assets/18f36e8d-26e5-415c-81f4-e7b81ba8a69b" /></p>
+
+> ℹ️ For more information, please see **Settings & Features** > **Customiser** > **Themes**
+
+- **Notification Type Tabs**: Switch between notification types.
+
+<p align="center"><img width="50%" src="https://github.com/user-attachments/assets/d1b4e5fa-b836-468a-92bb-a19f3944e69d" /></p>
+
+- **Customise**: Open the **Customiser** menu to customise achievement notifications.
+
+<p align="center"><img width="50%" src="https://github.com/user-attachments/assets/cf0ba51d-23bb-4c10-8a2d-e9fe997ec699" /></p>
+
+- **Show Test Notification**: Show an on-screen Test Notification, including any customisations made via the **Customiser** menu.
+
+<p align="center"><img width="50%" src="https://github.com/user-attachments/assets/a89c4753-eb35-40e7-804b-a6bfe37d9ab7" /></p>
+
 <hr/>
 </details>
 
 <details>
 <summary>&emsp;⚙ <b>Settings</b></summary>
 <hr/>
+
+<details>
+<summary>&emsp;<b>Language</b></summary>
+<br/>
+
+- **Language dropdown**: Select the UI language used within the app.
+- **Translate Achievements to Steam Language**: Attempt to load translations located within Steam's application files to display achievement information in the user's chosen Steam client language
+
+> ℹ️ This option attempts to locate translations in a JSON file stored within Steam's application data. If a translation for the current achievement cannot be located, achievement information retrieved from Steamworks will be displayed instead
+
+- **Max Translation Retries**: The number of times (per 100ms) attempts to locate valid translations for the current achievement will be made.
+
+> ℹ️ Steam currently only stores a small amount of achievement data within each game's associated JSON file. Any achievements that are not present within this file will be appended after the achievement is unlocked.
+> 
+> As appending new data can take time, increasing this value will increase the likelihood that translation data for the current achievement will be located, but may also delay the notification from appearing on-screen by the amount of time calculated by this setting.
+> 
+> If no valid translation data can be located for the current achievement, translations will fallback to the language specified in Steamworks.
+
+</details>
+
+<details>
+<summary>&emsp;<b>OS</b></summary>
+<br/>
+
+- **Create Desktop Shortcut**: Toggle a shortcut on the Desktop to run the app.
+- **Start at Login**: Start Steam Achievement Notifier automatically after logging in.
+- **Start Minimized**: After launching, hide the app UI window until opened from the System Tray.
+- **Disable Hardware Acceleration**\*: Disable Hardware Acceleration, which may improve performance on lower-end systems, or systems without a dedicated GPU.
+
+> ℹ️ \*App will restart after enabling/disabling this option
+
+</details>
+
+<details>
+<summary>&emsp;<b>Notifications</b></summary>
+<hr/>
+
+- **Trophy Mode**: Replace **Main**/**Rare**/**100%** notification types with **Bronze**/**Silver**/**Gold**/**Platinum**.
+- **Max Notifications**: Set the maximum number of simultaneous on-screen notifications.
+
+> ⚠️ Increasing the number of simultaneous on-screen notifications requires more resources and may result in reduced performance.
+
+- **Notification Spacing**\*: Set the distance between simultaneous on-screen notifications.
+
+> ℹ️ \*Only visible when **Max Notifications** is enabled
+
+- **Rare Percentage**: The percentage at which **Rare** achievement notifications will be triggered.
+
+> ℹ️ Any achievement with an unlock percentage above this value will be displayed as a **Main** notification
+> 
+> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Silver** notification instead
+
+- **Silver Percentage**: The percentage at which **Silver** notification assets will be displayed (e.g. **Rarity Badges**, **Decorations** etc.).
+
+> ℹ️ Any achievement with an unlock percentage below (or equal to) this value, and above the value of **Rare Percentage**, will display notification assets configured for **Silver** rarities
+> 
+> Any achievement with an unlock percentage above this value will display notification assets configured for **Bronze** rarities
+> 
+> If **Trophy Mode** is enabled, any achievement with an unlock percentage above this value will be displayed as a **Bronze** notification instead
+
+- **Show Percentage**: Display the unlock percentage of the achievement in the notification for the selected type(s).
+- **Sound-Only Mode**: Disable notifications, only playing sounds set via the **Customiser**.
+- **Show Tracking Notification**: Display a notification notifying the user that achievements for the detected game are being tracked.
+- **Tracking Scale**\*\*: Set the size of the tracking notification.
+- **Tracking Position**\*\*: Set the position of the tracking notification.
+
+> ℹ️ \*\*Only visible when **Show Tracking Notification** is enabled
+
+- **Disable Icon Caching**: Disable caching achievement icons while launching games.
+
+> ℹ️ This can greatly improve in-app performance when launching games, and may also resolve tracking issues with games that have a large number of achievements. However, in rare instances, disabling icon caching may result in missing achievement icons in notifications
+
+- **Notification Shortcuts**: Trigger a Test Notification via a keyboard shortcut. Shortcuts can be customised for each notification type.
+- **Custom Trigger**: Trigger a key/combo to be simulated when unlocking an achievement. Can be used to trigger keyboard shortcuts registered in external applications.
+- **Trigger Shortcut**: Trigger the specified key/combo when an achievement is unlocked.
+
+> ℹ️ Supports between 1-3 keys per shortcut. For keypresses/combos requiring less than 3 keys, press the desired keys and wait for the timer (5s) to end
+
+- **Trigger Delay**: Delay the specified key/combo by the number of seconds specified.
+- **Use Display Time**: Delay the specified key/combo based on the current notification type's **Display Time** value (set via the **Customiser** menu).
+- **Post to Discord Server**: Use a webhook URL to post in a Discord server whenever an achievement is unlocked.
+- **Webhook Types**: Toggle whether to post achievement information to a Discord server when a **Main**/**Rare**/**100%** achievement or **Test Notification** is unlocked.
+- **Add Spoiler Tag**: Add a spoiler tag to "Hidden" achievements when posted to Discord.
+- **Show AppID**: Show the Steam *AppID* of the current game in the footer of the webhook embed.
+- **Webhook URL**: Set the webhook URL for the desired Discord server.
+
+> ℹ️ A webhook URL is used to post to a Discord server/channel on behalf of a user or application. In order to set up a new webhook for a Discord server, the user must have a role within the desired server that allows the creation of webhooks
+> 
+> ***A webhook URL is required when using this option***
+> 
+> Refer to Discord's official documentation for more information
+
+- **Replay Notification**\*: Replay the notification for the last unlocked achievement.
+- **Replay Shortcut**\*: Replay the last achievement notification using the specified keyboard shortcut.
+
+> ⚠️ At least one Steam achievement must be unlocked in the current session before this option can be used
+
+<hr/>
+</details>
 
 <hr/>
 </details>
