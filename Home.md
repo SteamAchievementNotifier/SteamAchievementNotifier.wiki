@@ -358,9 +358,10 @@ This location contains files and folders created automatically by Electron:
 
 - **Game Display/Tracking Dot**: The game for which achievements are currently being tracked. Displays ***No Game Detected*** while no game is running. Additionally, the Tracking Dot indicates the tracking status of the app:
 
-> 🔴 No game is detected
-> 🟢 Achievements for a game are actively being tracked
-> 🟡 A game has been detected, but has no achievements
+| 🔴 | **No game is detected** |
+| ---- | ---- |
+| 🟢 | **Achievements for a game are actively being tracked** |
+| 🟡 | **A game has been detected, but has no achievements** |
 
 > ℹ️ Only displays game information for Steam games. Emulated games will appear under **Settings** > **RetroAchievements** > **Status Panel**.
 
