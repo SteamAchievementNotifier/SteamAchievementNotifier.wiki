@@ -54,6 +54,8 @@ When encountering this issue, there are multiple options:
 
 - Go to the **System Tray icon** > *right-click* > **Options** > **Release Game**
 - (Optional) An in-app dialog may appear to confirm release
+
+After completing any one of the above steps, Steam should no longer report the game as "Playing" after the game window closes.
 <hr/>
 </details>
 
@@ -133,7 +135,11 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 <summary>&emsp;⚠️ <b>Notification stutters during animation</b></summary>
 <hr/>
 
+If your GPU is under heavy load while running games, try enabling **Settings** > **OS** > **Disable Hardware Acceleration**. This will move any animation processing from the GPU to the CPU, which may help with visual stuttering.
 
+Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to stutter.
+
+Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
 
 <hr/>
 </details>
@@ -142,7 +148,11 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 <summary>&emsp;⚠️ <b>Notification is delayed</b></summary>
 <hr/>
 
+If the game is currently in Early Access on Steam, there have been several reports that achievement unlocks appear to be significantly delayed via Steamworks. As this would indicate a Steam-related issue, there is little that can be done to mitigate this - other than waiting until the game is fully released on Steam, which appears to solve the issue.
 
+Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to be delayed.
+
+Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
 
 <hr/>
 </details>
