@@ -914,7 +914,7 @@ This location contains files and folders created automatically by Electron:
 > 
 > 🛑 Please also ensure that customisations have been saved to the selected **Theme** via **Save Theme**. Any customisations not yet saved to the selected **Theme** will not be exported!
 
-> ℹ️ \* Due to the ability to change the contents of core notification files, **Import**/**Export Theme** will be disabled when **Settings** > **Advanced** > **Use Custom App Files** is enabled.
+> ℹ️ \*Due to the ability to change the contents of core notification files, **Import**/**Export Theme** will be disabled when **Settings** > **Advanced** > **Use Custom App Files** is enabled.
 
 <hr/>
 </details>
