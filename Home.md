@@ -770,7 +770,7 @@ This location contains files and folders created automatically by Electron:
         - **Background Image**: Load an image file to be used as the notification background.
         - **Brightness**: Set the brightness of the image used as the notification background.
         - **Blur**: Set the level of blur applied to the background of the notification.
-    - **Game Art**: Game-specific art located within `\<Steam installation directory\>/appcache/librarycache`.
+    - **Game Art**: Game-specific art located within `<Steam installation directory>/appcache/librarycache`.
         - **Brightness**: Set the brightness of the game art used as the notification background.
         - **Blur**: Set the level of blur applied to the background of the notification.
 
@@ -809,7 +809,7 @@ This location contains files and folders created automatically by Electron:
 - **Mask**: Enable masking parts of the notification with a custom image.
     - **Mask Image**\*: Load an image file to be used as the mask.
 
-> ℹ️ In CSS, `mask-mode: alpha` operates in the opposite way to what is usually expected - areas of transparency in the image file will be obscured, and areas of black/grey will allow the elements below to be visible.
+> ℹ️ \*In CSS, `mask-mode: alpha` operates in the opposite way to what is usually expected - areas of transparency in the image file will be obscured, and areas of black/grey will allow the elements below to be visible.
 
 <hr/>
 </details>
@@ -818,6 +818,29 @@ This location contains files and folders created automatically by Electron:
 <summary>&emsp;🎨 <b>Colors</b></summary>
 <hr/>
 
+- **Primary Color**: Set the primary color of the notification.
+
+- **Secondary Color**: Set the secondary color of the notification.
+
+- **Tertiary Color**: Set the tertiary color of the notification. *Only visible when certain **Notification Preset** options are selected.*
+
+- **Font Color**: Set the color of all text displayed within the notification.
+
+- **Use Custom Font Colors**: Individually set the color of text elements within the notification.
+    - **Color 1**\*: Set the color of the first text element.
+    - **Color 2**\*: Set the color of the second text element.
+    - **Color 3**\*: Set the color of the third text element.
+
+> ℹ️ \*Applied font colors are dependent on the element order specified in **Customiser** > **Preset** > **Notification Elements**.
+
+- **Font Outline**: Add an outline to all text displayed within the notification.
+    - **Font Outline Color**: Set the color of the text outline.
+    - **Font Outline Scale**: Set the thickness of the text outline.
+
+- **Font Shadow**: Add a shadow to all text displayed within the notification.
+    - **Font Outline Color**: Set the color of the text shadow.
+    - **Font Outline Scale**: Set the thickness of the text shadow.
+
 <hr/>
 </details>
 
@@ -825,12 +848,52 @@ This location contains files and folders created automatically by Electron:
 <summary>&emsp;🔣 <b>Icons</b></summary>
 <hr/>
 
+- **Icon Scale**: Increase or decrease the size of the achievement/game icon displayed within the notification.
+
+- **Icon Roundness**: Set the roundness of the achievement/game icon displayed within the notification.
+
+- **Use Game Icon**: Replace the icon of the unlocked achievement with the icon for the current game.
+    - **Game Icon Type**: Select which type of image to display as the **Game Icon**.
+        - **Icon**: The standard Library icon used for each Steam game.
+        - **Logo**: A separate Logo icon, usually displaying the game name as stylised text.
+
+- **Use Custom Icon**: Replace the icon of the unlocked achievement with a custom image file.
+    - **Custom Icon**: Load an image file to be used as the **Custom Icon**.
+
+- **Show Icon Border**: Display an image as a border around the achievement icon.
+    - **Icon Border**: Load an image file for use as a border around the achievement icon.
+    - **Use Rarity**: Change the displayed icon border image based on the rarity of the unlocked achievement.
+    - **Border Position**: Set whether to display the icon border image in front or behind the achievement icon.
+    - **Border Scale**: Increase or decrease the size of the icon border within the notification.
+    - **Horizontal Offset**: Increase or decrease the horizontal offset of the icon border within the notification.
+    - **Vertical Offset**: Increase or decrease the vertical offset of the icon border within the notification.
+
+- **Show Hidden Icon**: Display an image indicating the achievement is a hidden/secret achievement in the notification.
+    - **Hidden Icon**: Load an image file to replace the hidden/secret achievement icon.
+    - **Eye icon**: Toggle the visibility of the **Hidden Icon** element in **Customiser** previews and Test Notifications.
+
+- **Logo**\*: Load an image file to replace the **Logo** icon.
+    - **Logo Scale**: Increase or decrease the size of the **Logo** element within the notification.
+
+- **Decoration**\*: Load an image file to replace the **Decoration** icon.
+    - **Decoration Scale**: Increase or decrease the size of the **Decoration** element within the notification.
+    - **Replace Logo**: Replace the **Logo** icon in the notification with the selected **Decoration**.
+
+> ℹ️ \***Logo**/**Decoration** options are only visible on **Notification Presets** that display each element.
+
 <hr/>
 </details>
 
 <details>
-<summary>&emsp;↗ <b>Position</b></summary>
+<summary>&emsp;🎯 <b>Position</b></summary>
 <hr/>
+
+- **Screen Position**: Set the on-screen position of the notification.
+
+- **Use Custom Position**: Enable custom positioning for the notification.
+    - **Set**: Set the custom position for the notification.
+    - **Apply to All**: Apply the custom position to all other notification types.
+    - **Reset**: Reset the position of the notification to the default custom position.
 
 <hr/>
 </details>
@@ -838,6 +901,18 @@ This location contains files and folders created automatically by Electron:
 <details>
 <summary>&emsp;✨ <b>Theme</b></summary>
 <hr/>
+
+- **Update Theme**: Update the current **Theme** with the selected customisation options.
+
+- **Save Theme**: Save all configured customisation options as a new **Theme**.
+
+- **Import Theme**\*: Import customisations via a user-created **Theme** file.
+
+- **Export Theme**\*: Export the currently selected **Theme** for sharing.
+
+> ℹ️ Before attempting to export, please ensure the desired **Theme** has been selected either via the **Home Screen** > **Theme Select** menu or via **Customiser** > **Selected Theme**.
+> 
+> ⚠️ Please also ensure that customisations have been saved to the selected **Theme** via **Save Theme**. Any customisations not yet saved to the selected **Theme** will not be exported!
 
 <hr/>
 </details>
