@@ -303,8 +303,7 @@ Using Steamworks to get information about a user's stats is a method provided by
 
 All **Steam Achievement Notifier (V1.9)** app-generated files are extracted to a few different locations on your system, depending on your OS:
 
-Installation Directory
--
+**1. Installation Directory**
 
 The application is installed/extracted to the following directory:
 
@@ -313,8 +312,7 @@ The application is installed/extracted to the following directory:
 
 > ℹ️ On Windows, the uninstaller is also located here.
 
-Application Data Files
--
+**2. Application Data Files**
 
 This directory stores core files used by the application, such as:
 - `config.json`: Steam Achievement Notifier's main configuration file,
@@ -327,8 +325,7 @@ Core files are installed in the following directory:
 
 > ℹ️ If not working correctly, you can close the app, and then either delete this directory, or rename it for backup (e.g. Steam Achievement Notifier (V1.9).old). The files will then be rebuilt from scratch on next launch!
 
-Auto-Generated Electron Directory
--
+**3. Auto-Generated Electron Directory**
 
 This location contains files and folders created automatically by Electron:
 
