@@ -74,6 +74,64 @@ If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set
 </details>
 
 <details>
+<summary>&emsp;⚠️ <b>Notification stutters during animation</b></summary>
+<hr/>
+
+If your GPU is under heavy load while running games, try enabling **Settings** > **OS** > **Disable Hardware Acceleration**. This will move any animation processing from the GPU to the CPU, which may help with visual stuttering.
+
+Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to stutter.
+
+Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;⚠️ <b>Notification is delayed</b></summary>
+<hr/>
+
+If the game is currently in Early Access on Steam, there have been several reports that achievement unlocks appear to be significantly delayed via Steamworks. As this would indicate a Steam-related issue, there is little that can be done to mitigate this - other than waiting until the game is fully released on Steam, which appears to solve the issue.
+
+Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to be delayed.
+
+Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;⚠️ <b>Notification background is not transparent</b></summary>
+<hr/>
+
+If you have an NVIDIA graphics card:
+
+- Disable G-Sync if enabled
+- If you have changed any transparency-related settings within the NVIDIA Control Panel, try resetting them to default
+- Alternatively, setting all NVIDIA Control Panel settings to default appears to resolve this for some users
+
+Otherwise, try deleting Steam Achievement Notifier's GPU cache:
+
+- Close Steam Achievement Notifier if it is open (via **System Tray icon** > *right-click* > **Exit**)
+- Open the Start menu
+- Type `%appdata%` and press Enter
+- In the window that appears, find the `steamachievementnotifierv1.9` folder and delete it
+- Launch Steam Achievement Notifier again
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;⚠️ <b>Stream Notifications background is not transparent in OBS</b></summary>
+<hr/>
+
+> ℹ️ For more information on **Stream Notifications**, see the [Settings & Features]() section
+
+To resolve this issue, first ensure you are using the latest version of OBS, as older versions may not support transparency when capturing windows.
+
+Then, ensure you are using **Capture Method**: *Windows 10 (1903 and up)*. Other **Capture Methods** can introduce a non-transparent background when capturing windows.
+<hr/>
+</details>
+
+<details>
 <summary>&emsp;⚠️ <b>Tracking notification spawns repeatedly</b></summary>
 <hr/>
 
@@ -132,32 +190,6 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 </details>
 
 <details>
-<summary>&emsp;⚠️ <b>Notification stutters during animation</b></summary>
-<hr/>
-
-If your GPU is under heavy load while running games, try enabling **Settings** > **OS** > **Disable Hardware Acceleration**. This will move any animation processing from the GPU to the CPU, which may help with visual stuttering.
-
-Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to stutter.
-
-Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
-
-<hr/>
-</details>
-
-<details>
-<summary>&emsp;⚠️ <b>Notification is delayed</b></summary>
-<hr/>
-
-If the game is currently in Early Access on Steam, there have been several reports that achievement unlocks appear to be significantly delayed via Steamworks. As this would indicate a Steam-related issue, there is little that can be done to mitigate this - other than waiting until the game is fully released on Steam, which appears to solve the issue.
-
-Otherwise, if you have used the **Customiser** to customise achievement notifications, ensure any external assets (such as background images, icons, notification sounds etc.) are of a reasonable file size. Loading high-quality assets requires a large amount of background processing, which can cause notification animations to be delayed.
-
-Additionally, enabling lots of in-app features simultaneously will require more processing. If your system is already consuming many of the available resources by playing a game, this will impact Steam Achievement Notifier's ability to both efficiently perform background tasks and display on-screen elements without compromise.
-
-<hr/>
-</details>
-
-<details>
 <summary>&emsp;⚠️ <b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
 <hr/>
 
@@ -170,38 +202,6 @@ Try manually specifying the **Language** setting for the current game:
 Alternatively, enable the **Settings** > **Language** > **Translate Achievements to Steam Language** setting. Enabling this setting will attempt to load locally-stored translations for achievements in the user's chosen Steam UI language.
 
 > ℹ️ This may also be caused by [adding a game to the Library while Steam's language is set to **English**](https://github.com/ceifa/steamworks.js/issues/141#issuecomment-2168689532)
-<hr/>
-</details>
-
-<details>
-<summary>&emsp;⚠️ <b>Notification background is not transparent</b></summary>
-<hr/>
-
-If you have an NVIDIA graphics card:
-
-- Disable G-Sync if enabled
-- If you have changed any transparency-related settings within the NVIDIA Control Panel, try resetting them to default
-- Alternatively, setting all NVIDIA Control Panel settings to default appears to resolve this for some users
-
-Otherwise, try deleting Steam Achievement Notifier's GPU cache:
-
-- Close Steam Achievement Notifier if it is open (via **System Tray icon** > *right-click* > **Exit**)
-- Open the Start menu
-- Type `%appdata%` and press Enter
-- In the window that appears, find the `steamachievementnotifierv1.9` folder and delete it
-- Launch Steam Achievement Notifier again
-<hr/>
-</details>
-
-<details>
-<summary>&emsp;⚠️ <b>Stream Notifications background is not transparent in OBS</b></summary>
-<hr/>
-
-> ℹ️ For more information on **Stream Notifications**, see the [Settings & Features]() section
-
-To resolve this issue, first ensure you are using the latest version of OBS, as older versions may not support transparency when capturing windows.
-
-Then, ensure you are using **Capture Method**: *Windows 10 (1903 and up)*. Other **Capture Methods** can introduce a non-transparent background when capturing windows.
 <hr/>
 </details>
 
