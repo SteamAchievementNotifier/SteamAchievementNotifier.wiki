@@ -722,8 +722,8 @@ This location contains files and folders created automatically by Electron:
         - **Badge Font Color**: Set the font color of the badge.
         - **Badge Size**: Set the size of the badge.
         - **Badge Roundness**: Set the roundness of the badge.
-        - **Horizontal Offset**: "Offset the position of the badge element horizontally.
-        - **Vertical Offset**: "Offset the position of the badge element vertically.
+        - **Horizontal Offset**: Offset the position of the badge element horizontally.
+        - **Vertical Offset**: Offset the position of the badge element vertically.
         - **Use Icon**: Display a rarity-based icon as the badge element.
             - **Reset Badge Icons**: Reset all badge icons to default.
 
@@ -747,12 +747,69 @@ This location contains files and folders created automatically by Electron:
 <summary>&emsp;🎵 <b>Sound</b></summary>
 <hr/>
 
+- **Sound Mode**: Select either a single audio file, or a randomly selected audio file from within a folder containing multiple audio files, when a notification occurs.
+    - **Sound File**: Select an audio file to play when a notification occurs.
+    - **Sound Folder**: Select a folder from which an audio file will be randomly selected when a notification occurs.
+
+- **Volume**: Set the playback volume of the audio file.
+
+- **Preview**: Preview the selected audio file, or an audio file randomly selected from the folder.
+
 <hr/>
 </details>
 
 <details>
 <summary>&emsp;🖌 <b>Style</b></summary>
 <hr/>
+
+- **Background Style**: Select the style for the background of the notification.
+    - **Solid**: A single color. *Set via **Customiser** > **Colors** > **Primary Color**.*
+    - **Gradient**: A two-color gradient effect. *Set via **Customiser** > **Colors** > **Primary Color**/**Secondary Color**.*
+        - **Gradient Angle**: Set the angle of the gradient.
+    - **Background Image**: A user-defined image file.
+        - **Background Image**: Load an image file to be used as the notification background.
+        - **Brightness**: Set the brightness of the image used as the notification background.
+        - **Blur**: Set the level of blur applied to the background of the notification.
+    - **Game Art**: Game-specific art located within `\<Steam installation directory\>/appcache/librarycache`.
+        - **Brightness**: Set the brightness of the game art used as the notification background.
+        - **Blur**: Set the level of blur applied to the background of the notification.
+
+- **Roundness**: Set the roundness of the notification edges.
+
+- **Font Size**: Set the size of the font used in the notification.
+    - **Use Custom Font Sizes**\*: Individually increase or decrease the size of text elements within the notification.
+        - **Unlock Message**: Increase or decrease the size of the unlock message text element.
+        - **Title**: Increase or decrease the size of the achievement title text element.
+        - **Description**: Increase or decrease the size of the achievement description text element.
+
+> ℹ️ \*Preservation of the intended notification layout cannot be guaranteed when changing individual font size values.
+
+- **Text Spacing**: Adjust the vertical spacing between text elements within the notification.
+
+- **Opacity**: Set the overall opacity of the notification.
+    - **Background Only**: Only set the opacity for the notification background, keeping other elements at full opacity. *Only able to be changed when **Opacity** is set to < 100%.*
+
+- **Outline**: Display an outline around the notification.
+    - **Outline Type**: Select the type of outline to show around the notification.
+        - **Solid**: A solid outline.
+        - **Dashed**: A dashed outline.
+        - **Dotted**: A dotted outline.
+    - **Outline Color**: Set the color of the outline around the notification.
+    - **Outline Width**: Set the width of the outline around the notification.
+
+- **Glow**: Enable a glow effect that surrounds the notification.
+    - **Size**: Set the size of the glow effect.
+    - **Horizontal Offset**: Offset the position of the glow effect horizontally.
+    - **Vertical Offset**: Offset the position of the glow effect vertically.
+    - **Color**: Set the color of the glow effect.
+        - **Use Rarity**: Change the color of the glow effect based on the rarity of the unlocked achievement.
+    - **Animation**: Select a preset animation to be applied to the glow effect.
+        - **Speed**: Set the speed of the animation applied to the glow effect.
+
+- **Mask**: Enable masking parts of the notification with a custom image.
+    - **Mask Image**\*: Load an image file to be used as the mask.
+
+> ℹ️ In CSS, `mask-mode: alpha` operates in the opposite way to what is usually expected - areas of transparency in the image file will be obscured, and areas of black/grey will allow the elements below to be visible.
 
 <hr/>
 </details>
