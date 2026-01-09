@@ -910,9 +910,11 @@ This location contains files and folders created automatically by Electron:
 
 - **Export Theme**\*: Export the currently selected **Theme** for sharing.
 
-> ℹ️ Before attempting to export, please ensure the desired **Theme** has been selected either via the **Home Screen** > **Theme Select** menu or via **Customiser** > **Selected Theme**.
+> ⚠️ Before attempting to export, please ensure the desired **Theme** has been selected either via the **Home Screen** > **Theme Select** menu or via **Customiser** > **Selected Theme**.
 > 
-> ⚠️ Please also ensure that customisations have been saved to the selected **Theme** via **Save Theme**. Any customisations not yet saved to the selected **Theme** will not be exported!
+> 🛑 Please also ensure that customisations have been saved to the selected **Theme** via **Save Theme**. Any customisations not yet saved to the selected **Theme** will not be exported!
+
+> ℹ️ \* Due to the ability to change the contents of core notification files, **Import**/**Export Theme** will be disabled when **Settings** > **Advanced** > **Use Custom App Files** is enabled.
 
 <hr/>
 </details>
