@@ -31,37 +31,34 @@ Steam Achievement Notifier needs to "release" data for the current game to allow
 
 When encountering this issue, there are multiple options:
 
-> ℹ️ For more information on **Auto-Release Games**, see the [Settings & Features]() section
+> ℹ️ For more information on **Auto-Release Games**, see **Settings & Features** > **Settings** > **Games** > **Auto-Release Games**
 
-Add Auto-Release Game entry via window focus
--
+**1. Add Auto-Release Game entry via window focus**
 
-> - If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
-> - Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game** (only available when a game is detected)
->    - Within this dialog, the current game can automatically be added to **Settings** > **Games** > **Auto-Release Games** by doing the following:
->        - Click the **Add** button
->        - A 5-second timer will start counting down
->        - Within these 5 seconds, focus the target game window
->        - Once the timer completes, a new **Auto-Release Games** entry will be added for the current game
+- If the ***Game EXE not found!*** notification appears when launching a game, click the notification to open an in-app dialog
+- Additionally, a similar dialog can be opened via the **System Tray icon** > *right-click* > **Auto-Release Game** (only available when a game is detected)
+    - Within this dialog, the current game can automatically be added to **Settings** > **Games** > **Auto-Release Games** by doing the following:
+        - Click the **Add** button
+        - A 5-second timer will start counting down
+        - Within these 5 seconds, focus the target game window
+        - Once the timer completes, a new **Auto-Release Games** entry will be added for the current game
 
-Add Auto-Release Game entry manually
--
+**2. Add Auto-Release Game entry manually**
 
-> - Go to **Settings** > **Games** > **Auto-Release Games**
-> - Click **New...**
-> - Add the game's *AppID* and expected EXE file
-> - Click **Add** to create a new entry for the game
+- Go to **Settings** > **Games** > **Auto-Release Games**
+- Click **New...**
+- Add the game's *AppID* and expected EXE file
+- Click **Add** to create a new entry for the game
 
-Release the game manually
--
+**3. Release the game manually**
 
-> - Go to the **System Tray icon** > *right-click* > **Options** > **Release Game**
-> - (Optional) An in-app dialog may appear to confirm release
+- Go to the **System Tray icon** > *right-click* > **Options** > **Release Game**
+- (Optional) An in-app dialog may appear to confirm release
 <hr/>
 </details>
 
 <details>
-<summary>&emsp;⚠️ <b>Notification sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
+<summary>&emsp;⚠️ <b>Unlock sound can be heard, but notification cannot be seen, or notification only appears when tabbing out</b></summary>
 <hr/>
 
 If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set to ***Borderless***/***Borderless Windowed*** (not ***Fullscreen***). Any application external to a ***Fullscreen*** game *cannot* display content above it\*.
@@ -75,29 +72,27 @@ If the game uses *DirectX 9/10/11*\*, ensure your in-game display setting is set
 </details>
 
 <details>
-<summary>&emsp;⚠️ <b>"Now Tracking" notification spawns repeatedly</b></summary>
+<summary>&emsp;⚠️ <b>Tracking notification spawns repeatedly</b></summary>
 <hr/>
 
 When encountering this issue, try running **Steam Achievement Notifier (V1.9)** as Administrator:
 
-> - Open the **Start Menu**
-> - Type `Steam Achievement Notifier (V1.9)`
-> - *Right-click*
-> - Select **Run as Administrator**
+- Open the **Start Menu**
+- Type `Steam Achievement Notifier (V1.9)`
+- *Right-click*
+- Select **Run as Administrator**
 
 If running as Administrator still does not resolve the issue, try enabling **Settings** > **Advanced** > **Alt. Process Mode**.
 <hr/>
 </details>
 
 <details>
-<summary>&emsp;⚠️ <b>"Now Tracking" notification reappears after the game closes</b></summary>
+<summary>&emsp;⚠️ <b>Tracking notification reappears after the game closes</b></summary>
 <hr/>
 
 When a game is closed, if ***No Game Detected*** is initially displayed in the **Game Display** box (along with the **System Tray icon** displaying a red dot), but the **Now Tracking** notification spawns again soon afterwards, this would indicate that Steam is taking longer than usual to reset the status of the current game.
 
-To fix this:
-
-- Increase the value of **Settings** > **Advanced** > **Release Delay**
+To fix this, increase the value of **Settings** > **Advanced** > **Release Delay**.
 
 > ℹ️ This will ensure Steam Achievement Notifier waits the specified number of seconds before attempting to track the next game - therefore allowing Steam additional time to reset the status of the current game.
 <hr/>
@@ -113,18 +108,18 @@ If there is an error stating `Failed to execute "GetCimInstance" command: Error 
 
 In order to fix this issue, add a new *environmental variable* entry for **Powershell** on the system:
 
-> 1. Type `env` into the **Start Menu**
-> 2. When it appears, click *Edit the system environment variables*
-> 3. Once the window opens, click the *Environmental variables...* button
-> 4. Under the *System Variables* section at the bottom of the window that appears, select the ***Path*** entry
-> 5. Click the *Edit...* button
-> 6. Another window will appear. Click the *New* button, which will create an empty text field
-> 7. Paste the following text into the text field: `%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`
-> 8. Click the *OK* button\* on all opened windows to save the new *environmental variable*
+1. Type `env` into the **Start Menu**
+2. When it appears, click *Edit the system environment variables*
+3. Once the window opens, click the *Environmental variables...* button
+4. Under the *System Variables* section at the bottom of the window that appears, select the ***Path*** entry
+5. Click the *Edit...* button
+6. Another window will appear. Click the *New* button, which will create an empty text field
+7. Paste the following text into the text field: `%SYSTEMROOT%\System32\WindowsPowerShell\v1.0\`
+8. Click the *OK* button\* on all opened windows to save the new *environmental variable*
 
 > ⚠️ \* Ensure only *OK* is clicked, not *Cancel* - cancelling any of these windows will also cancel your changes!
 
-> 9. Exit the app via **System Tray** > **Options** > **Exit**, then relaunch. Games should now be detected as normal!
+9. Exit the app via **System Tray** > **Options** > **Exit**, then relaunch. Games should now be detected as normal!
 
 If any other errors are appearing in `san.log`/`rust.log`/`sanhelper.log`, please report the issue via [GitHub](https://github.com/SteamAchievementNotifier/SteamAchievementNotifier/issues/new/choose) or [Discord](https://discord.gg/FxCFtpd3eu).
 
@@ -135,14 +130,32 @@ If the above does not solve the issue, you may be missing the [Latest Microsoft 
 </details>
 
 <details>
+<summary>&emsp;⚠️ <b>Notification stutters during animation</b></summary>
+<hr/>
+
+
+
+<hr/>
+</details>
+
+<details>
+<summary>&emsp;⚠️ <b>Notification is delayed</b></summary>
+<hr/>
+
+
+
+<hr/>
+</details>
+
+<details>
 <summary>&emsp;⚠️ <b>Achievement titles/descriptions are shown in English when Steam is set to use a different language</b></summary>
 <hr/>
 
 Try manually specifying the **Language** setting for the current game:
 
-> - Open **Steam** > **Library**
-> - *Right-click* the game > **Properties**
-> - On the **General** tab (selected by default), select your desired language from the **Language** dropdown menu
+- Open **Steam** > **Library**
+- *Right-click* the game > **Properties**
+- On the **General** tab (selected by default), select your desired language from the **Language** dropdown menu
 
 Alternatively, enable the **Settings** > **Language** > **Translate Achievements to Steam Language** setting. Enabling this setting will attempt to load locally-stored translations for achievements in the user's chosen Steam UI language.
 
@@ -156,17 +169,17 @@ Alternatively, enable the **Settings** > **Language** > **Translate Achievements
 
 If you have an NVIDIA graphics card:
 
-> - Disable G-Sync if enabled
-> - If you have changed any transparency-related settings within the NVIDIA Control Panel, try resetting them to default
-> - Alternatively, setting all NVIDIA Control Panel settings to default appears to resolve this for some users
+- Disable G-Sync if enabled
+- If you have changed any transparency-related settings within the NVIDIA Control Panel, try resetting them to default
+- Alternatively, setting all NVIDIA Control Panel settings to default appears to resolve this for some users
 
 Otherwise, try deleting Steam Achievement Notifier's GPU cache:
 
-> - Close Steam Achievement Notifier if it is open (via **System Tray icon** > *right-click* > **Exit**)
-> - Open the Start menu
-> - Type `%appdata%` and press Enter
-> - In the window that appears, find the `steamachievementnotifierv1.9` folder and delete it
-> - Launch Steam Achievement Notifier again
+- Close Steam Achievement Notifier if it is open (via **System Tray icon** > *right-click* > **Exit**)
+- Open the Start menu
+- Type `%appdata%` and press Enter
+- In the window that appears, find the `steamachievementnotifierv1.9` folder and delete it
+- Launch Steam Achievement Notifier again
 <hr/>
 </details>
 
@@ -285,8 +298,8 @@ Installation Directory
 
 The application is installed/extracted to the following directory:
 
-> - **Windows**: `C:/Users/%username%/AppData/Local/Programs/steamachievementnotifierv1.9`
-> - **Linux**\*: `~/tmp/.mount_Steam` (\*Extracted from portable AppImage - Only visible while app is running)
+- **Windows**: `C:/Users/%username%/AppData/Local/Programs/steamachievementnotifierv1.9`
+- **Linux**\*: `~/tmp/.mount_Steam` (\*Extracted from portable AppImage - Only visible while app is running)
 
 > ℹ️ On Windows, the uninstaller is also located here.
 
@@ -294,13 +307,13 @@ Application Data Files
 -
 
 This directory stores core files used by the application, such as:
-> - `config.json`: Steam Achievement Notifier's main configuration file,
-> - `customfiles`: The directory from which **Use Custom App Files** loads data
+- `config.json`: Steam Achievement Notifier's main configuration file,
+- `customfiles`: The directory from which **Use Custom App Files** loads data
 
 Core files are installed in the following directory:
 
-> - **Windows**: `C:/Users/%username%/AppData/Local/Steam Achievement Notifier (V1.9)`
-> - **Linux**: `~/.local/share/Steam Achievement Notifier (V1.9)`
+- **Windows**: `C:/Users/%username%/AppData/Local/Steam Achievement Notifier (V1.9)`
+- **Linux**: `~/.local/share/Steam Achievement Notifier (V1.9)`
 
 > ℹ️ If not working correctly, you can close the app, and then either delete this directory, or rename it for backup (e.g. Steam Achievement Notifier (V1.9).old). The files will then be rebuilt from scratch on next launch!
 
@@ -309,8 +322,8 @@ Auto-Generated Electron Directory
 
 This location contains files and folders created automatically by Electron:
 
-> - **Windows**: `C:/Users/%username%/AppData/Roaming/steamachievementnotifierv1.9`
-> - **Linux**: `~/.config/steamachievementnotifierv1.9`
+- **Windows**: `C:/Users/%username%/AppData/Roaming/steamachievementnotifierv1.9`
+- **Linux**: `~/.config/steamachievementnotifierv1.9`
 
 <hr/>
 </details>
